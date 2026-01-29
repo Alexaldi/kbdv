@@ -75,11 +75,12 @@ Data bersifat agregat nasional (tidak mencakup level provinsi/kabupaten)
 
 Kelompok 5 – KBVD
 
-Faturahman
+Rixky Faturahman
 
-Gilang
+Gilang Aldiano
 
-Gading
+Gading Pamungkas
+
 ---
 
 ## 📚 Referensi
